@@ -169,30 +169,50 @@ A digital platform supporting the activities of a university research community.
 </p>
 
 ---
-
-## GitHub Analytics
-
+ 
+## 📊 GitHub Analytics
+ 
 <div align="center">
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=minhaj14d&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=minhaj14d&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</a>
-
-<br />
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=minhaj14d&theme=tokyonight&hide_border=true&border_radius=8)](https://git.io/streak-stats)
-
+[![GitHub stats](https://github-stats-extended.vercel.app/api?username=minhaj14d&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/stats-organization/github-stats-extended)
+[![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=minhaj14d&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)](https://github.com/stats-organization/github-stats-extended)
+ 
 </div>
-
 ---
-
-## Contribution Activity
-
-[![Minhaj's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=minhaj14d&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
+ 
+## 🔥 Contribution Streak
+ 
+<div align="center">
+[![GitHub Streak](https://streak-stats.demolab.com?user=minhaj14d&theme=tokyonight&hide_border=true&border_radius=8)](https://git.io/streak-stats)
+ 
+</div>
+---
+ 
+## 📈 Contribution Activity
+ 
+<div align="center">
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=minhaj14d&theme=tokyo-night&hide_border=true&area=true&custom_title=Minhaj%27s%20Contribution%20Activity)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+ 
+</div>
+---
+ 
+## 🏆 GitHub Trophies
+ 
+<div align="center">
+[![Trophies](https://github-profile-trophy.vercel.app/?username=minhaj14d&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+ 
+</div>
+---
+ 
+## 🧩 What I Like Building
+ 
+```text
+Applied AI & ML          ███████████████████░
+Mathematical Modeling    ███████████████████░
+Numerical Methods        ██████████████████░░
+Bangla Language Tech     █████████████████░░░
+Developer Tools          ████████████████░░░░
+Research Communities     ████████████████░░░░
+```
 ---
 
 <div align="center">
